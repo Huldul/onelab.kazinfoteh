@@ -1,0 +1,5 @@
+<?php
+
+$MESS['ONELAB_KAZINFOTEH_SENDER_NAME'] = 'KazInfoTeh SMS';
+$MESS['ONELAB_KAZINFOTEH_ERROR_EMPTY_TOKEN'] = 'Не указан Auth Token';
+$MESS['ONELAB_KAZINFOTEH_ERROR_UNAVAILABLE'] = 'SMS-сервис KazInfoTeh недоступен';
