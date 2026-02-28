@@ -22,7 +22,7 @@ class onelab_kazinfoteh extends CModule
         $this->MODULE_NAME = Loc::getMessage('ONELAB_KAZINFOTEH_MODULE_NAME');
         $this->MODULE_DESCRIPTION = Loc::getMessage('ONELAB_KAZINFOTEH_MODULE_DESCRIPTION');
         $this->PARTNER_NAME = 'Onelab';
-        $this->PARTNER_URI = '';
+        $this->PARTNER_URI = 'https://onelab.kz';
         $this->MODULE_GROUP_RIGHTS = 'N';
     }
 
